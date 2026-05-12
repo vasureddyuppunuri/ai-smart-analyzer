@@ -7,6 +7,7 @@ import Forecasting from './pages/Forecasting';
 import Compliance from './pages/Compliance';
 import Settings from './pages/Settings';
 import DataManagement from './pages/DataManagement';
+import Growth from './pages/Growth';
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/forecasting" element={<Forecasting />} />
           <Route path="/compliance" element={<Compliance />} />
           <Route path="/data" element={<DataManagement />} />
+          <Route path="/growth" element={<Growth />} />
           <Route path="/settings" element={<Settings />} />
         </Route>
       </Routes>

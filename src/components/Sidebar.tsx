@@ -6,6 +6,7 @@ import {
   TrendingUp,
   Shield,
   Database,
+  BarChart3,
   Settings,
   ChevronLeft,
   ChevronRight,
@@ -25,6 +26,7 @@ const navItems = [
   { to: '/forecasting', icon: TrendingUp, label: 'Forecasting' },
   { to: '/compliance', icon: Shield, label: 'Compliance' },
   { to: '/data', icon: Database, label: 'Data Management' },
+  { to: '/growth', icon: BarChart3, label: 'Growth' },
   { to: '/settings', icon: Settings, label: 'Settings' },
 ];
 
